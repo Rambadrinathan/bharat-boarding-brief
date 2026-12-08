@@ -6,6 +6,7 @@
       "server.mjs",
       "README.md",
       "RESEARCH_REPORT.md",
+      "handover-aryan/**",
       "**/.*",
       "**/node_modules/**"
     ],

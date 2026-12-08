@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Starter trilingual (English, Hindi, Bengali) voice-native screening question bank for Classes 3-5 and 6-8 preparatory boarding admission (50,000 -> 5,000 funnel). Expand to 120-150 items per language before production launch.",
+  "scoring_weights": {
+    "arithmetic": 0.30,
+    "verbal_reasoning": 0.30,
+    "language_comprehension": 0.20,
+    "gk_and_readiness": 0.20
+  },
+  "items": [
+    {
+      "id": "ARITH_C35_L1_01",
+      "domain": "arithmetic",
+      "grade_band": "3-5",
+      "difficulty": 1,
+      "max_points": 5,
+      "time_limit_sec": 35,
+      "ask_explanation_probe": false,
+      "prompts": {
+        "en": "If one pencil costs 8 rupees, how much will 6 pencils cost?",
+        "hi": "अगर एक पेंसिल की कीमत 8 रुपये है, तो 6 पेंसिल कितने रुपये की होंगी?",
+        "bn": "একটি পেন্সিলের দাম যদি ৮ টাকা হয়, তাহলে ৬টি পেন্সিলের দাম কত হবে?"
+      },
+      "canonical_answer": "48",
+      "accepted_variants": ["48", "forty eight", "forty-eight", "अड़तालीस", "artalis", "adtalis", "আটচল্লিশ", "atchollish", "48 rupees", "48 taka"],
+      "explanation_probe": null
+    },
+    {
+      "id": "ARITH_C35_L2_01",
+      "domain": "arithmetic",
+      "grade_band": "3-5",
+      "difficulty": 2,
+      "max_points": 8,
+      "time_limit_sec": 45,
+      "ask_explanation_probe": true,
+      "prompts": {
+        "en": "Four notebooks together cost 60 rupees. How much will 7 of those same notebooks cost?",
+        "hi": "चार कॉपियों की कुल कीमत 60 रुपये है। ऐसी ही 7 कॉपियों की कीमत कितनी होगी?",
+        "bn": "চারটি খাতার মোট দাম ৬০ টাকা। ওই একই রকম ৭টি খাতার দাম কত হবে?"
+      },
+      "canonical_answer": "105",
+      "accepted_variants": ["105", "one hundred five", "one hundred and five", "एक सौ पांच", "ek sau paanch", "একশো পাঁচ", "eksho panch"],
+      "explanation_probe": {
+        "en": "Great! Can you quickly tell me how you got that answer?",
+        "hi": "बहुत बढ़िया! क्या तुम जल्दी से बता सकते हो कि तुमने यह जवाब कैसे निकाला?",
+        "bn": "দারুণ! তুমি কি একটু বলবে কীভাবে এই উত্তরটা বের করলে?"
+      },
+      "expected_reasoning_keywords": ["15", "divide by 4", "60/4", "one notebook 15", "15 times 7", "पंद्रह", "পনেরো"]
+    },
+    {
+      "id": "ARITH_C35_L3_01",
+      "domain": "arithmetic",
+      "grade_band": "3-5",
+      "difficulty": 3,
+      "max_points": 10,
+      "time_limit_sec": 55,
+      "ask_explanation_probe": true,
+      "prompts": {
+        "en": "A train leaves the station at 9:30 in the morning and reaches the next city at 1:15 in the afternoon. How many hours and minutes did the journey take?",
+        "hi": "एक ट्रेन सुबह 9 बजकर 30 मिनट पर स्टेशन से चलती है और दोपहर 1 बजकर 15 मिनट पर अगले शहर पहुंचती है। सफर में कुल कितने घंटे और कितने मिनट लगे?",
+        "bn": "একটি ট্রেন সকাল ৯টা ৩০ মিনিটে স্টেশন ছেড়ে দুপুর ১টা ১৫ মিনিটে পরের শহরে পৌঁছায়। যাত্রাটি করতে মোট কত ঘণ্টা কত মিনিট সময় লাগল?"
+      },
+      "canonical_answer": "3 hours 45 minutes",
+      "accepted_variants": ["3 hours 45 minutes", "3 hr 45 min", "225 minutes", "तीन घंटे पैंतालीस मिनट", "paune char ghante", "पौने चार घंटे", "তিন ঘণ্টা পঁয়তাল্লিশ মিনিট", "পৌনে চার ঘণ্টা"],
+      "explanation_probe": {
+        "en": "Nice work! Walk me through how you counted the time.",
+        "hi": "शाबाश! बताओ तुमने समय कैसे गिना?",
+        "bn": "খুব ভালো! তুমি সময়টা কীভাবে হিসাব করলে একটু বলো তো?"
+      },
+      "expected_reasoning_keywords": ["12:30", "3 hours", "45 minutes", "30 minutes to 10", "साढ़े बारह", "সাড়ে বারো"]
+    },
+    {
+      "id": "ARITH_C68_L2_01",
+      "domain": "arithmetic",
+      "grade_band": "6-8",
+      "difficulty": 2,
+      "max_points": 8,
+      "time_limit_sec": 50,
+      "ask_explanation_probe": true,
+      "prompts": {
+        "en": "A bicycle priced at 4,000 rupees is sold at a 15 percent discount. What is the selling price?",
+        "hi": "4,000 रुपये की एक साइकिल पर 15 प्रतिशत की छूट दी जाती है। साइकिल कितने रुपये में बेची जाएगी?",
+        "bn": "৪,০০০ টাকা দামের একটি সাইকেলে ১৫ শতাংশ ছাড় দেওয়া হলে, সাইকেলটির বিক্রয়মূল্য কত হবে?"
+      },
+      "canonical_answer": "3400",
+      "accepted_variants": ["3400", "three thousand four hundred", "thirty four hundred", "तीन हजार चार सौ", "chautis sau", "তিন হাজার চারশো", "চৌত্রিশশো"],
+      "explanation_probe": {
+        "en": "Tell me in one sentence how you calculated the discount.",
+        "hi": "एक लाइन में बताओ तुमने 15 प्रतिशत छूट कैसे निकाली?",
+        "bn": "এক লাইনে বলো তো, তুমি ১৫ শতাংশ ছাড়টা কীভাবে হিসাব করলে?"
+      },
+      "expected_reasoning_keywords": ["600", "10 percent is 400", "5 percent is 200", "4000 minus 600", "छह सौ", "ছয়শো"]
+    },
+    {
+      "id": "LOGIC_C35_L1_01",
+      "domain": "verbal_reasoning",
+      "grade_band": "3-5",
+      "difficulty": 1,
+      "max_points": 5,
+      "time_limit_sec": 35,
+      "ask_explanation_probe": false,
+      "prompts": {
+        "en": "Listen carefully to these four words: Mango, Apple, Potato, Banana. Which one does not belong with the others, and why?",
+        "hi": "ध्यान से ये चार शब्द सुनो: आम, सेब, आलू, केला। इनमें से कौन सा शब्द बाकियों से अलग है, और क्यों?",
+        "bn": "এই চারটি শব্দ মন দিয়ে শোনো: আম, আপেল, আলু, কলা। এর মধ্যে কোনটি অন্যগুলোর থেকে আলাদা, আর কেন?"
+      },
+      "canonical_answer": "Potato (vegetable, others are fruits)",
+      "accepted_variants": ["potato", "आलू", "aloo", "আলু"],
+      "explanation_probe": null
+    },
+    {
+      "id": "LOGIC_C35_L2_01",
+      "domain": "verbal_reasoning",
+      "grade_band": "3-5",
+      "difficulty": 2,
+      "max_points": 8,
+      "time_limit_sec": 45,
+      "ask_explanation_probe": true,
+      "prompts": {
+        "en": "Listen to this number pattern: 2, 6, 12, 20. What number should come next?",
+        "hi": "इस संख्या पैटर्न को ध्यान से सुनो: 2, 6, 12, 20। इसके बाद अगली संख्या क्या आएगी?",
+        "bn": "এই সংখ্যার ধারাটি মন দিয়ে শোনো: ২, ৬, ১২, ২০। এর পরের সংখ্যাটি কী হবে?"
+      },
+      "canonical_answer": "30",
+      "accepted_variants": ["30", "thirty", "तीस", "tees", "ত্রিশ", "trish"],
+      "explanation_probe": {
+        "en": "Spot on! What rule did you notice between the numbers?",
+        "hi": "बिल्कुल सही! संख्याओं के बीच तुमने कौन सा नियम देखा?",
+        "bn": "একদম ঠিক! সংখ্যাগুলোর মধ্যে তুমি কী নিয়ম খুঁজে পেলে?"
+      },
+      "expected_reasoning_keywords": ["+4", "+6", "+8", "+10", "difference increases by 2", "add 10", "दस जोड़ना", "১০ যোগ"]
+    },
+    {
+      "id": "LOGIC_C35_L3_01",
+      "domain": "verbal_reasoning",
+      "grade_band": "3-5",
+      "difficulty": 3,
+      "max_points": 10,
+      "time_limit_sec": 55,
+      "ask_explanation_probe": true,
+      "prompts": {
+        "en": "Ravi is taller than Mohan, and Sohan is shorter than Mohan. Priya is taller than Ravi. Who is the tallest among all four?",
+        "hi": "रवि, मोहन से लंबा है, और सोहन, मोहन से छोटा है। प्रिया, रवि से लंबी है। चारों में सबसे लंबा कौन है?",
+        "bn": "রবি মোহনের চেয়ে লম্বা, আর সোহন মোহনের চেয়ে খাটো। প্রিয়া রবির চেয়ে লম্বা। এই চারজনের মধ্যে সবচেয়ে লম্বা কে?"
+      },
+      "canonical_answer": "Priya",
+      "accepted_variants": ["priya", "प्रिया", "প্রিয়া"],
+      "explanation_probe": {
+        "en": "Can you tell me the order from tallest to shortest?",
+        "hi": "क्या तुम सबसे लंबे से सबसे छोटे का क्रम बता सकते हो?",
+        "bn": "তুমি কি সবচেয়ে লম্বা থেকে সবচেয়ে খাটো ক্রমটা বলতে পারবে?"
+      },
+      "expected_reasoning_keywords": ["Priya, Ravi, Mohan, Sohan", "प्रिया रवि मोहन सोहन", "প্রিয়া রবি মোহন সোহন"]
+    },
+    {
+      "id": "LANG_C35_L2_01",
+      "domain": "language_comprehension",
+      "grade_band": "3-5",
+      "difficulty": 2,
+      "max_points": 10,
+      "time_limit_sec": 60,
+      "ask_explanation_probe": false,
+      "prompts": {
+        "en": "Listen to this short story: Meera lived in a dry village where the well often ran empty in summer. Every monsoon, she and her grandfather dug small trenches around their mango trees to catch rainwater. After three years, their well stayed full even in May. Question: What simple habit helped keep Meera's village well full in summer?",
+        "hi": "यह छोटी कहानी सुनो: मीरा एक ऐसे गांव में रहती थी जहां गर्मियों में कुआं अक्सर सूख जाता था। हर बारिश में वह और उसके दादाजी आम के पेड़ों के चारों ओर छोटे गड्ढे खोदते थे ताकि बारिश का पानी जमीन में जमा हो सके। तीन साल बाद मई की गर्मी में भी उनका कुआं पानी से भरा रहने लगा। सवाल: किस आसान आदत से गर्मियों में भी कुआं भरा रहने लगा?",
+        "bn": "এই ছোট্ট গল্পটা শোনো: মীরা এমন এক গ্রামে থাকত যেখানে গরমকালে কুয়ো প্রায়ই শুকিয়ে যেত। প্রতি বর্ষায় সে আর তার দাদু আমগাছের চারপাশে ছোট ছোট গর্ত খুঁড়ে বৃষ্টির জল জমাত। তিন বছর পর মে মাসের গরমেও তাদের কুয়ো জলে ভরা থাকত। প্রশ্ন: কোন সহজ অভ্যাসের ফলে গরমকালেও কুয়ো জলে ভরা থাকত?"
+      },
+      "canonical_answer": "Digging small trenches around mango trees during monsoon to catch/store rainwater",
+      "accepted_variants": ["rainwater harvesting", "digging trenches", "catching rainwater", "बारिश का पानी जमा करना", "गड्ढे खोदना", "বৃষ্টির জল জমানো", "গর্ত খোঁড়া"],
+      "explanation_probe": null
+    },
+    {
+      "id": "GK_C35_L1_01",
+      "domain": "gk_and_readiness",
+      "grade_band": "3-5",
+      "difficulty": 1,
+      "max_points": 5,
+      "time_limit_sec": 30,
+      "ask_explanation_probe": false,
+      "prompts": {
+        "en": "Which planet in our solar system is called the Red Planet?",
+        "hi": "हमारे सौरमंडल के किस ग्रह को 'लाल ग्रह' कहा जाता है?",
+        "bn": "আমাদের সৌরজগতের কোন গ্রহকে 'লাল গ্রহ' বলা হয়?"
+      },
+      "canonical_answer": "Mars",
+      "accepted_variants": ["mars", "मंगल", "mangal", "mangal grah", "মঙ্গল", "মঙ্গল গ্রহ"],
+      "explanation_probe": null
+    },
+    {
+      "id": "READINESS_ALL_01",
+      "domain": "gk_and_readiness",
+      "grade_band": "3-8",
+      "difficulty": 2,
+      "max_points": 10,
+      "time_limit_sec": 60,
+      "ask_explanation_probe": false,
+      "prompts": {
+        "en": "Last question: Suppose you get selected to live and study at a boarding school away from home. What is one thing you are excited about, and one thing you think might be hard at first?",
+        "hi": "आखिरी सवाल: मान लो तुम्हारा चयन घर से दूर एक हॉस्टल स्कूल में पढ़ने के लिए हो जाता है। ऐसी कौन सी एक बात है जिसके लिए तुम सबसे ज्यादा उत्साहित हो, और कौन सी एक बात शुरू में थोड़ी मुश्किल लग सकती है?",
+        "bn": "শেষ প্রশ্ন: ধরো বাড়ি থেকে দূরে একটি বোর্ডিং স্কুলে থাকার ও পড়ার জন্য তুমি নির্বাচিত হলে। কোন একটি বিষয় নিয়ে তুমি সবচেয়ে বেশি উৎসাহিত, আর কোন একটি বিষয় শুরুতে একটু কঠিন মনে হতে পারে?"
+      },
+      "canonical_answer": "Open-ended rubric: evaluates independent thought, emotional awareness, communication clarity, and genuine motivation (not memorized script).",
+      "accepted_variants": [],
+      "rubric_dimensions": ["authenticity", "clarity_of_expression", "emotional_maturity", "motivation_for_structured_learning"]
+    }
+  ]
+}
